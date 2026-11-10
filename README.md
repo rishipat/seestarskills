@@ -1,2 +1,17 @@
-# seestarskills
-Collection of skills for performing various seestar related operations. 
+# Seestar skills for Codex
+
+[Seestar Backup](skills/seestar-backup/SKILL.md) copies and verifies captures from a mounted Seestar telescope on macOS. It includes a Perl helper that can remove verified originals when you explicitly request cleanup.
+
+## Install
+
+Accept the GitHub repository invitation first. Give Codex the private repo URL and ask:
+
+> Clone this private repository with my GitHub credentials and run `make install SKILL=seestar-backup` from its root. Install the skill only.
+
+If `make` is unavailable, copy the entire `skills/seestar-backup` folder into `~/.agents/skills/` after checking that the destination does not already exist.
+
+You can also clone the repo yourself and run `make install SKILL=seestar-backup` from its root. The installer copies the entire skill, including its helper, to `~/.agents/skills/seestar-backup`. To install for just one project, set `SKILLS_DIR` to that project's `.agents/skills` directory. If the destination exists, move it aside before installing a new copy. Open a new Codex chat and invoke `$seestar-backup` when you're ready to use it.
+
+## Add another skill
+
+Add a folder under `skills/` with a `SKILL.md` whose name matches the folder. Keep any scripts and references inside that folder. Install it with `make install SKILL=<folder-name>`.
