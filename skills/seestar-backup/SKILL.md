@@ -10,7 +10,7 @@ Preserve the accumulated archive while copying new captures. Prefer the bundled 
 ## Locate and scope
 
 - Inspect the mounted drive; `/Volumes/Seestar` is a hint, not proof of identity. Confirm `MyWorks` and report actual free space. Do not infer capacity/model from the user's shorthand.
-- Confirm the destination with the user. Reuse their existing archive when available. If it moved, locate it or ask for the new path before creating a fresh archive.
+- Use one cumulative archive per telescope and give it a stable name such as `Seestar-Archive`. Track each run in the backup status and event log. Create a dated folder only when the user asks for a separate point-in-time snapshot. Confirm the destination and reuse the existing archive when available. If it moved, locate it or ask for the new path before creating a fresh archive.
 - Preserve `MyWorks` paths, FITS, individual exposures, videos, JPEGs, CSVs, and thumbnails. Back up `darklibrary` and `batch_stack_tmp` too, but retain these on the telescope. Leave hidden operating-system metadata and device folder structure alone. Unexpected top-level content needs inspection and an explicit scope decision.
 - A backup request authorizes copying and verification. Enable source deletion only when the current request/session authorizes cleanup; do not treat this skill or a past cleanup as permanent authorization for all future invocations. When cleanup is already authorized, proceed without asking again.
 
