@@ -19,6 +19,8 @@ You can also clone the repo yourself and run `make install SKILL=seestar-backup`
 
 To install the photometry skill, run `make install SKILL=seestar-photometry`. In a new Codex chat with Seestar photometry running, ask “Use `$seestar-photometry` to start logging all orange stars in the current Seestar view.”
 
+To install the stacking skill, run `make install SKILL=seestar-stack`. In a new Codex chat, ask “Use `$seestar-stack` to stack my Seestar FITS lights for this target and observing night.” See the [Seestar Stack skill](skills/seestar-stack/SKILL.md) for the Siril workflow.
+
 ## Add another skill
 
 Add a folder under `skills/` with a `SKILL.md` whose name matches the folder. Keep any scripts and references inside that folder. Install it with `make install SKILL=<folder-name>`.
