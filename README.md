@@ -4,6 +4,8 @@
 
 [Seestar Photometry](skills/seestar-photometry/SKILL.md) marks orange variable stars for logging in an active Seestar session. Seestar shows a green ring around each marked star and displays **Recording** in its details.
 
+[Seestar Stack](skills/seestar-stack/SKILL.md) aligns and stacks Seestar FITS light frames in Siril and verifies the resulting linear FITS.
+
 <p><img src="docs/images/photometry-field.jpg" width="250" alt="Seestar photometry field with orange variable-star circles and green logging rings"></p>
 <p><img src="docs/images/photometry-recording.jpg" width="450" alt="GP And magnitude plot with the green Recording indicator and Cancel Logging button"></p>
 
